@@ -1,0 +1,57 @@
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="4.0">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>cb881360-11fd-4521-be5b-ae0f03b0850a</ProjectGuid>
+    <ProjectHome>.</ProjectHome>
+    <StartupFile>auditablellm-e0\e0.py</StartupFile>
+    <SearchPath>
+    </SearchPath>
+    <WorkingDirectory>.</WorkingDirectory>
+    <OutputPath>.</OutputPath>
+    <Name>llm-audit</Name>
+    <RootNamespace>llm-audit</RootNamespace>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <DebugSymbols>true</DebugSymbols>
+    <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+    <DebugSymbols>true</DebugSymbols>
+    <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="auditablellm-e0\e0.py" />
+    <Compile Include="auditablellm-e1\e1.py" />
+    <Compile Include="auditablellm-e1\summarize_e1.py" />
+    <Compile Include="auditablellm-e2\e2.py" />
+    <Compile Include="auditablellm-e2\summarize_e2.py" />
+    <Compile Include="auditablellm-e3\e3.py" />
+    <Compile Include="auditablellm-e3\summarize_e3.py" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="auditablellm-e0\" />
+    <Folder Include="auditablellm-e0\data\" />
+    <Folder Include="auditablellm-e0\data\ml-latest-small\" />
+    <Folder Include="auditablellm-e1\" />
+    <Folder Include="auditablellm-e2\" />
+    <Folder Include="auditablellm-e3\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="auditablellm-e0\data\ml-latest-small.zip" />
+    <Content Include="auditablellm-e0\data\ml-latest-small\links.csv" />
+    <Content Include="auditablellm-e0\data\ml-latest-small\movies.csv" />
+    <Content Include="auditablellm-e0\data\ml-latest-small\ratings.csv" />
+    <Content Include="auditablellm-e0\data\ml-latest-small\README.txt" />
+    <Content Include="auditablellm-e0\data\ml-latest-small\tags.csv" />
+  </ItemGroup>
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)\Python Tools\Microsoft.PythonTools.targets" />
+  <!-- Uncomment the CoreCompile target to enable the Build command in
+       Visual Studio and specify your pre- and post-build commands in
+       the BeforeBuild and AfterBuild targets below. -->
+  <!--<Target Name="CoreCompile" />-->
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+</Project>
